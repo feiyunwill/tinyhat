@@ -1,7 +1,7 @@
 pkgbase = systemd
 pkgname = systemd systemd-libs systemd-resolvconf systemd-sysvcompat
 pkgver = 263
-pkgrel = 1
+pkgrel = 2
 arch = i486 i686 x86_64 x86_64_v3 aarch64
 url = https://www.github.com/systemd/systemd
 nvchecker = source=git git=https://github.com/systemd/systemd.git prefix=v 'exclude_regex=.*rc.*'

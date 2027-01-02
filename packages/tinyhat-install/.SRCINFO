@@ -1,6 +1,6 @@
 pkgbase = tinyhat-install
 	pkgdesc = Installs Tiny Hat on a disk, set up from an ICODE, a sentence that holds your choices
-	pkgver = 1.0.3
+	pkgver = 1.0.4
 	pkgrel = 1
 	url = https://github.com/xyproto/tinyhat-install
 	arch = i486
@@ -17,7 +17,7 @@ pkgbase = tinyhat-install
 	depends = xfsprogs
 	depends = dosfstools
 	depends = tipi
-	source = tinyhat-install-1.0.3.tar.gz::https://github.com/xyproto/tinyhat-install/archive/refs/tags/v1.0.3.tar.gz
-	sha256sums = 4fd38c387917cc98c4048d54c4b9d265b58233447358d063d7fc7ea3b708567c
+	source = tinyhat-install-1.0.4.tar.gz::https://github.com/xyproto/tinyhat-install/archive/refs/tags/v1.0.4.tar.gz
+	sha256sums = b83693f1d69b75ebf41701b06aeb5d48692af04a506bbbd899de8313f48cc589
 
 pkgname = tinyhat-install
